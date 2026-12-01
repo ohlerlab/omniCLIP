@@ -107,7 +107,11 @@ $ python3 omniCLIP.py parsingBG --help
 
 ## Contributors
 
+## de.NBI Service
 
+<img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="300">
 
-## License
-GNU GPL license (v3)
+This is an approved de.NBI service.
+
+### License
+GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
